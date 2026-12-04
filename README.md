@@ -1,0 +1,24 @@
+# ระบบตรวจสอบสถานะเซิร์ฟเวอร์ (Server Status Monitor)
+
+ระบบสำหรับตรวจสอบสถานะการเชื่อมต่อของเซิร์ฟเวอร์แบบ Real-time
+
+## สมาชิกผู้พัฒนา
+- นายสมชาย รักดี (รหัสนักศึกษา 65xxxxxx)
+
+## วิธีการติดตั้งและรันระบบ
+1. Clone repository นี้ไปยังเครื่องคอมพิวเตอร์ของคุณ
+2. ตั้งค่าเซิร์ฟเวอร์ที่ต้องการทดสอบใน `config/servers.json`
+3. รันคำสั่ง:
+   ```bash
+   docker-compose up -d --build
+   ```
+4. เปิดเบราว์เซอร์และเข้าไปที่ `http://localhost:8080`
+
+## ภาพผลลัพธ์การทำงาน (Screenshots)
+![alt text](image-1.png)
+### หน้าจอแสดงสถานะเซิร์ฟเวอร์ (Frontend)
+![หน้าจอแสดงผลการทำงานของระบบ](images/result.png)
+![alt text](image.png)
+### การทำงานของ Container ใน Docker
+![alt text](image-2.png)
+![alt text](image-3.png)
