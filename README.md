@@ -14,7 +14,7 @@
    ```
 4. เปิดเบราว์เซอร์และเข้าไปที่ `http://localhost:8080`
 ##Load-Balance
-![Uploading image.png…]()
+<img width="1919" height="390" alt="image" src="https://github.com/user-attachments/assets/f7fd16e0-b393-4147-95ee-783341c19136" />
 ##ภาพแสดงสถานะระบบตอนปกติ (Online)
 ![alt text](image-1.png)
 ##ภาพแสดงสถานะระบบตอนจำลองการล่ม (Offline)
