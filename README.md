@@ -13,7 +13,8 @@
    docker-compose up -d --build
    ```
 4. เปิดเบราว์เซอร์และเข้าไปที่ `http://localhost:8080`
-
+##Load-Balance
+![Uploading image.png…]()
 ##ภาพแสดงสถานะระบบตอนปกติ (Online)
 ![alt text](image-1.png)
 ##ภาพแสดงสถานะระบบตอนจำลองการล่ม (Offline)
