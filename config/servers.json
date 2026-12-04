@@ -2,12 +2,12 @@
     {
         "name": "Server 1",
         "host": "example.com",
-        "port": 80
+        "port": 82
     },
     {
         "name": "Server 2",
         "host": "example.org",
-        "port": 443
+        "port": 83
     },
     {
         "name": "Server 3",

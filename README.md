@@ -14,8 +14,10 @@
    ```
 4. เปิดเบราว์เซอร์และเข้าไปที่ `http://localhost:8080`
 
-## ภาพผลลัพธ์การทำงาน (Screenshots)
+##ภาพแสดงสถานะระบบตอนปกติ (Online)
 ![alt text](image-1.png)
+##ภาพแสดงสถานะระบบตอนจำลองการล่ม (Offline)
+![alt text](image-4.png)
 ### หน้าจอแสดงสถานะเซิร์ฟเวอร์ (Frontend)
 ![หน้าจอแสดงผลการทำงานของระบบ](images/result.png)
 ![alt text](image.png)
